@@ -1,0 +1,3 @@
+# Preserve CRLF bytes expected by manifest.json sha256 for Molex vendor STEP asset.
+parts/connectors/rj45-molex-85513-5013/RJ45_Molex_85513-5013.step text eol=crlf
+parts/connectors/rj45-molex-85513-5013/vendor/0855135013.stp text eol=crlf
